@@ -1,0 +1,17 @@
+{
+  "name": "JK Discharge Capture",
+  "short_name": "JK Discharge",
+  "description": "Offline discharge summary capture, OCR, rule checker and Word exporter for JK Institute of Neurology.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fbfd",
+  "theme_color": "#00B0F0",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
